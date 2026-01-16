@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-community
+langchain-google-genai
+chromadb
+sentence-transformers==2.2.2
+huggingface-hub==0.16.4
+transformers==4.33.3
+torch
+rank_bm25
+pypdf
+docx2txt
+python-pptx
+beautifulsoup4
+requests
+python-dotenv
